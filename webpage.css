@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+h1 {
+    background-color: teal;
+    padding: 20px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    background-color: rgb(45, 222, 222);
+    font-size: large;
+    text-transform: capitalize;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+nav ul li a:hover {
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+section {
+    margin: 20px;
+}
+
+section h2 {
+    padding: 20px;
+    text-transform: capitalize;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 26px;
+}
+
+.home-item {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+
+.home-item div {
+    height: 300px;
+    width: 400px;
+    background-color: slategrey;
+}
+
+.photo {
+    display: flex;
+}
+
+.photo img {
+    width: 500px;
+}
+
+form {
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    border: 2px solid gold;
+}
+
+form input {
+    margin: 20px;
+    height: 25px;
+    outline: none;
+    border: 1.5px solid steelblue;
+    font-size: larger;
+}
+form textarea{
+    width: 95%;
+    border: 1.5px solid steelblue;
+    margin: 0px 20px;
+    font-size: larger;
+}
+form input[type="submit"]{
+    width: 100px;
+    margin-left: 300px;
+    background-color: cadetblue;
+    border: none;
+}
